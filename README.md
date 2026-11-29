@@ -5,4 +5,4 @@ Speech and language models for [Sheng](https://sheng.live), kept in one place so
 | Release | What | Licence |
 | --- | --- | --- |
 | typhoon-2026-11-29 | Thai: [typhoon-ai/typhoon-asr-streaming-nemotron-0.6b](https://huggingface.co/typhoon-ai/typhoon-asr-streaming-nemotron-0.6b), converted for sherpa-onnx | OpenMDW-1.1 |
-| mirror-2026-11-29 | Exact copies: NVIDIA Nemotron 3.5 streaming, Chinese streaming Zipformer, Whisper tiny (language ID), CT-Transformer punctuation, Supertonic 3 and Kokoro voices (all from [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases)), Qwen2.5 1.5B Instruct GGUF (from [Qwen](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF)) | Each model's own |
+| mirror-2026-11-29 | Exact copies: NVIDIA Nemotron 3.5 streaming, Chinese streaming Zipformer, Whisper tiny (language ID), CT-Transformer punctuation (all from [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx/releases)), Qwen3 1.7B GGUF (Q4_K_M from [unsloth](https://huggingface.co/unsloth/Qwen3-1.7B-GGUF)) | Each model's own |
